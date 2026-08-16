@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JalRakshak | Rural Northeast India</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                💧
+            </div>
+
+            <div>
+                <h2>JalRakshak</h2>
+                <span>Community Health</span>
+            </div>
+
+        </div>
+
+
+        <nav>
+
+            <button class="nav-item active"
+                    onclick="showPage('dashboard', this)">
+                🏠 Dashboard
+            </button>
+
+            <button class="nav-item"
+                    onclick="showPage('warning', this)">
+                🚨 Early Warning
+            </button>
+
+            <button class="nav-item"
+                    onclick="showPage('water', this)">
+                💧 Water Monitoring
+            </button>
+
+            <button class="nav-item"
+                    onclick="showPage('patients', this)">
+                👥 Patient Priority
+            </button>
+
+            <button class="nav-item"
+                    onclick="showPage('worker', this)">
+                🩺 Health Worker
+            </button>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <p>SIH Prototype</p>
+
+            <small>
+                Community-level early warning
+            </small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1 id="pageTitle">
+                    Community Dashboard
+                </h1>
+
+                <p id="pageSubtitle">
+                    Monitor community health and water-related risks
+                </p>
+
+            </div>
+
+
+            <div class="location">
+
+                📍 Rural Northeast India
+
+            </div>
+
+        </header>
+
+
+        <!-- ================================================= -->
+        <!-- DASHBOARD -->
+        <!-- ================================================= -->
+
+        <section id="dashboard" class="page active-page">
+
+
+            <!-- TARGET REGION -->
+
+            <div class="region-banner">
+
+                <div class="region-icon">
+                    📍
+                </div>
+
+                <div>
+
+                    <h3>
+                        Target Region: Rural Northeast India
+                    </h3>
+
+                    <p>
+                        Community-focused monitoring of water-borne
+                        disease risks in vulnerable rural areas.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- WELCOME -->
+
+            <div class="welcome-card">
+
+                <div>
+
+                    <h2>
+                        Welcome to JalRakshak 💧
+                    </h2>
+
+                    <p>
+                        Smart Community Health Monitoring &
+                        Early Warning System for Water-Borne Diseases.
+                    </p>
+
+                </div>
+
+
+                <div class="risk-badge">
+                    Monitoring Active
+                </div>
+
+            </div>
+
+
+            <!-- STAT CARDS -->
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        🏘️
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Villages Monitored
+                        </span>
+
+                        <h2>
+                            12
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon red">
+                        🦠
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Diarrhoeal Reports
+                        </span>
+
+                        <h2>
+                            48
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon orange">
+                        ⚠️
+                    </div>
+
+                    <div>
+
+                        <span>
+                            High Risk Villages
+                        </span>
+
+                        <h2>
+                            3
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        💧
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Water Sources
+                        </span>
+
+                        <h2>
+                            24
+                        </h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COMMUNITY RISK -->
+
+            <div class="section-title">
+
+                <h2>
+                    Community Risk Overview
+                </h2>
+
+                <span>
+                    Simulated prototype data
+                </span>
+
+            </div>
+
+
+            <div class="village-grid">
+
+
+                <div class="village-card low">
+
+                    <div class="village-header">
+
+                        <h3>
+                            Village B
+                        </h3>
+
+                        <span>
+                            LOW
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Normal health trend
+                    </p>
+
+                    <div class="progress">
+
+                        <div style="width:25%"></div>
+
+                    </div>
+
+                    <strong>
+                        25 / 100
+                    </strong>
+
+                </div>
+
+
+                <div class="village-card medium">
+
+                    <div class="village-header">
+
+                        <h3>
+                            Village C
+                        </h3>
+
+                        <span>
+                            MODERATE
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Minor increase in reports
+                    </p>
+
+                    <div class="progress">
+
+                        <div style="width:48%"></div>
+
+                    </div>
+
+                    <strong>
+                        48 / 100
+                    </strong>
+
+                </div>
+
+
+                <div class="village-card high">
+
+                    <div class="village-header">
+
+                        <h3>
+                            Village A
+                        </h3>
+
+                        <span>
+                            HIGH
+                        </span>
+
+                    </div>
+
+                    <p>
+                        Health + water risk detected
+                    </p>
+
+                    <div class="progress">
+
+                        <div style="width:82%"></div>
+
+                    </div>
+
+                    <strong>
+                        82 / 100
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- WHY HIGH RISK -->
+
+            <div class="analysis-card">
+
+                <div class="section-title">
+
+                    <h2>
+                        Why is Village A at High Risk?
+                    </h2>
+
+                </div>
+
+
+                <div class="factor-grid">
+
+
+                    <div class="factor">
+
+                        <span>🦠</span>
+
+                        <div>
+
+                            <h4>
+                                Health Trend
+                            </h4>
+
+                            <p>
+                                Diarrhoeal reports are increasing.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="factor">
+
+                        <span>💧</span>
+
+                        <div>
+
+                            <h4>
+                                Water Risk
+                            </h4>
+
+                            <p>
+                                Community water source requires verification.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="factor">
+
+                        <span>🌧️</span>
+
+                        <div>
+
+                            <h4>
+                                Environmental Signal
+                            </h4>
+
+                            <p>
+                                Recent rainfall may increase contamination risk.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="factor">
+
+                        <span>📍</span>
+
+                        <div>
+
+                            <h4>
+                                Community Pattern
+                            </h4>
+
+                            <p>
+                                Reports are concentrated in Village A.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- EARLY WARNING -->
+        <!-- ================================================= -->
+
+        <section id="warning" class="page">
+
+
+            <div class="page-heading">
+
+                <h2>
+                    🚨 Early Warning
+                </h2>
+
+                <p>
+                    Identify emerging community-level water-borne
+                    disease risks.
+                </p>
+
+            </div>
+
+
+            <div class="alert-card">
+
+
+                <div class="alert-icon">
+                    ⚠️
+                </div>
+
+
+                <div class="alert-content">
+
+
+                    <div class="alert-top">
+
+                        <h2>
+                            High Community Risk
+                        </h2>
+
+                        <span>
+                            Village A
+                        </span>
+
+                    </div>
+
+
+                    <p>
+                        An unusual increase in diarrhoeal reports
+                        has been detected alongside water-related
+                        and environmental risk indicators.
+                    </p>
+
+
+                    <div class="alert-time">
+
+                        Target Region:
+                        Rural Northeast India
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="section-title">
+
+                <h2>
+                    Risk Factors
+                </h2>
+
+            </div>
+
+
+            <div class="factor-grid">
+
+
+                <div class="factor">
+
+                    <span>📈</span>
+
+                    <div>
+
+                        <h4>
+                            Increasing Reports
+                        </h4>
+
+                        <p>
+                            18 reports this week compared with
+                            5 previously.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="factor">
+
+                    <span>💧</span>
+
+                    <div>
+
+                        <h4>
+                            Water Risk
+                        </h4>
+
+                        <p>
+                            Community water source requires
+                            investigation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="factor">
+
+                    <span>🌧️</span>
+
+                    <div>
+
+                        <h4>
+                            Recent Rainfall
+                        </h4>
+
+                        <p>
+                            Environmental conditions may increase
+                            contamination risk.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="factor">
+
+                    <span>🏘️</span>
+
+                    <div>
+
+                        <h4>
+                            Village-Level Pattern
+                        </h4>
+
+                        <p>
+                            Reports are concentrated within
+                            the community.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTION -->
+
+            <div class="action-card">
+
+                <h2>
+                    Recommended Action
+                </h2>
+
+
+                <ul>
+
+                    <li>
+                        💧 Verify the suspected water source.
+                    </li>
+
+                    <li>
+                        👥 Verify reported community cases.
+                    </li>
+
+                    <li>
+                        🚰 Provide safe-water guidance.
+                    </li>
+
+                    <li>
+                        📊 Continue monitoring the village.
+                    </li>
+
+                    <li>
+                        🏥 Refer severe cases to the appropriate
+                        health facility.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- WATER MONITORING -->
+        <!-- ================================================= -->
+
+        <section id="water" class="page">
+
+
+            <div class="page-heading">
+
+                <h2>
+                    💧 Water Monitoring
+                </h2>
+
+                <p>
+                    Monitor water-related risk indicators
+                    associated with rural communities.
+                </p>
+
+            </div>
+
+
+            <div class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        💧
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Total Sources
+                        </span>
+
+                        <h2>
+                            24
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        ✅
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Normal
+                        </span>
+
+                        <h2>
+                            19
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon red">
+                        ⚠️
+                    </div>
+
+                    <div>
+
+                        <span>
+                            Risk Indicators
+                        </span>
+
+                        <h2>
+                            5
+                        </h2>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-card">
+
+                <h2>
+                    Community Water Sources
+                </h2>
+
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Village
+                            </th>
+
+                            <th>
+                                Source
+                            </th>
+
+                            <th>
+                                Risk Level
+                            </th>
+
+                            <th>
+                                Linked Reports
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <tr>
+
+                            <td>
+                                Village A
+                            </td>
+
+                            <td>
+                                Community Well
+                            </td>
+
+                            <td>
+                                <span class="status high-status">
+                                    HIGH
+                                </span>
+                            </td>
+
+                            <td>
+                                18
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Village B
+                            </td>
+
+                            <td>
+                                Hand Pump
+                            </td>
+
+                            <td>
+                                <span class="status low-status">
+                                    LOW
+                                </span>
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Village C
+                            </td>
+
+                            <td>
+                                River Source
+                            </td>
+
+                            <td>
+                                <span class="status medium-status">
+                                    MODERATE
+                                </span>
+                            </td>
+
+                            <td>
+                                8
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- PATIENT PRIORITY -->
+        <!-- ================================================= -->
+
+        <section id="patients" class="page">
+
+
+            <div class="page-heading">
+
+                <h2>
+                    👥 Patient Priority
+                </h2>
+
+                <p>
+                    Help health workers prioritize cases
+                    requiring attention.
+                </p>
+
+            </div>
+
+
+            <div class="table-card">
+
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Case ID
+                            </th>
+
+                            <th>
+                                Village
+                            </th>
+
+                            <th>
+                                Reported Symptoms
+                            </th>
+
+                            <th>
+                                Priority
+                            </th>
+
+                            <th>
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <tr>
+
+                            <td>
+                                #JR-104
+                            </td>
+
+                            <td>
+                                Village A
+                            </td>
+
+                            <td>
+                                Severe diarrhoea
+                            </td>
+
+                            <td>
+                                <span class="status high-status">
+                                    HIGH
+                                </span>
+                            </td>
+
+                            <td>
+                                Refer
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                #JR-105
+                            </td>
+
+                            <td>
+                                Village A
+                            </td>
+
+                            <td>
+                                Diarrhoea + weakness
+                            </td>
+
+                            <td>
+                                <span class="status high-status">
+                                    HIGH
+                                </span>
+                            </td>
+
+                            <td>
+                                Monitor
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                #JR-106
+                            </td>
+
+                            <td>
+                                Village C
+                            </td>
+
+                            <td>
+                                Mild diarrhoea
+                            </td>
+
+                            <td>
+                                <span class="status medium-status">
+                                    MEDIUM
+                                </span>
+                            </td>
+
+                            <td>
+                                Monitor
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                #JR-107
+                            </td>
+
+                            <td>
+                                Village B
+                            </td>
+
+                            <td>
+                                Mild symptoms
+                            </td>
+
+                            <td>
+                                <span class="status low-status">
+                                    LOW
+                                </span>
+                            </td>
+
+                            <td>
+                                Routine follow-up
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- HEALTH WORKER -->
+        <!-- ================================================= -->
+
+        <section id="worker" class="page">
+
+
+            <div class="page-heading">
+
+                <h2>
+                    🩺 Health Worker
+                </h2>
+
+                <p>
+                    Community-level information and
+                    recommended actions.
+                </p>
+
+            </div>
+
+
+            <div class="worker-grid">
+
+
+                <div class="worker-card">
+
+                    <div class="worker-icon">
+                        📝
+                    </div>
+
+                    <h3>
+                        Record Community Report
+                    </h3>
+
+                    <p>
+                        Enter new health observations reported
+                        by the community.
+                    </p>
+
+                    <button onclick="showDemoMessage()">
+                        Add Report
+                    </button>
+
+                </div>
+
+
+                <div class="worker-card">
+
+                    <div class="worker-icon">
+                        💧
+                    </div>
+
+                    <h3>
+                        Verify Water Source
+                    </h3>
+
+                    <p>
+                        Check a water source when a community
+                        risk warning is generated.
+                    </p>
+
+                    <button onclick="showDemoMessage()">
+                        Start Verification
+                    </button>
+
+                </div>
+
+
+                <div class="worker-card">
+
+                    <div class="worker-icon">
+                        🚨
+                    </div>
+
+                    <h3>
+                        Active Warning
+                    </h3>
+
+                    <p>
+                        Village A requires attention because
+                        multiple risk indicators are increasing.
+                    </p>
+
+                    <button onclick="showPage('warning', null)">
+                        View Warning
+                    </button>
+
+                </div>
+
+
+                <div class="worker-card">
+
+                    <div class="worker-icon">
+                        🏥
+                    </div>
+
+                    <h3>
+                        Patient Referral
+                    </h3>
+
+                    <p>
+                        Severe or high-priority cases can be
+                        referred to the appropriate health facility.
+                    </p>
+
+                    <button onclick="showPage('patients', null)">
+                        View Cases
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- WORKFLOW -->
+
+            <div class="workflow-card">
+
+                <h2>
+                    JalRakshak Community Workflow
+                </h2>
+
+
+                <div class="workflow">
+
+
+                    <div>
+                        👥
+                        <span>
+                            Community
+                        </span>
+                    </div>
+
+
+                    <b>
+                        →
+                    </b>
+
+
+                    <div>
+                        🩺
+                        <span>
+                            ASHA / Health Worker
+                        </span>
+                    </div>
+
+
+                    <b>
+                        →
+                    </b>
+
+
+                    <div>
+                        📊
+                        <span>
+                            Health + Water Data
+                        </span>
+                    </div>
+
+
+                    <b>
+                        →
+                    </b>
+
+
+                    <div>
+                        🤖
+                        <span>
+                            Risk Analysis
+                        </span>
+                    </div>
+
+
+                    <b>
+                        →
+                    </b>
+
+
+                    <div>
+                        🚨
+                        <span>
+                            Early Warning
+                        </span>
+                    </div>
+
+
+                    <b>
+                        →
+                    </b>
+
+
+                    <div>
+                        🩺
+                        <span>
+                            Action
+                        </span>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+    <!-- MESSAGE BOX -->
+
+    <div id="messageBox" class="message-box">
+        Prototype action
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
